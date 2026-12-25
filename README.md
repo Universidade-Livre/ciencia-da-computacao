@@ -56,6 +56,7 @@ SOFTWARE.
 # Conteúdos
 
 - [Sumário](#sum%C3%A1rio)
+- [Plataforma de Estudos](#plataforma-de-estudos)
 - [Comunidade](#comunidade)
 - [Técnicas de estudo, organização e aprendizagem](#t%C3%A9cnicas-de-estudo-organiza%C3%A7%C3%A3o-e-aprendizagem)
 - [Currículo](#curr%C3%ADculo)
@@ -103,6 +104,21 @@ Apenas publique em seu GitHub e espaços públicos os materiais que seu Curso pe
 **[Como contribuir](https://github.com/Universidade-Livre/ciencia-da-computacao/blob/main/CONTRIBUTING.md)**
 
 **[Conseguindo ajuda](https://github.com/Universidade-Livre/ciencia-da-computacao/blob/main/HELP.md)** (Detalhes sobre o FAQ e servidor)
+
+# Plataforma de Estudos
+
+> [!NOTE]
+> Projeto em desenvolvimento ativo (`beta`) — contribuições e feedbacks são bem-vindos!
+Universidade Brasileira Livre conta com uma **plataforma web open-source** para acompanhar o currículo de forma interativa:
+
+- Visualizar a grade curricular e os pré-requisitos entre disciplinas
+- Assistir às aulas diretamente pela plataforma
+- Acompanhar o progresso dos estudos (localmente no navegador ou sincronizado em conta)
+
+**Links:**
+- [Acessar a plataforma](https://plataforma.ulivre.dev/)
+- [Código-fonte e contribuição:](https://github.com/Universidade-Livre/universidade)
+
 
 # Comunidade
 
